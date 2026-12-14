@@ -1,0 +1,38 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-warning">
+<a class="navbar-brand" href="#">
+  <img
+    src="https://rukminim2.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=60"
+    alt="Flipkart Logo"
+  >
+</a>
+  <button class="navbar-toggler" (click)="isMenuOpen = !isMenuOpen"   type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon" ></span>
+  </button>
+
+  <div   [ngClass]="isMenuOpen ? 'collapse navbar-collapse show' : 'collapse navbar-collapse'" class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        
+        <a class="nav-link" routerLink="fashion" > <i class="fa-solid fa-shirt fa-2x"></i> <br> Fashion   <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" > <i class="fa-solid fa-mobile-screen fa-2x"></i> <br> Mobail</a>
+    
+      </li>
+   
+    
+
+     <li class="nav-item">
+        <a class="nav-link" href="#">
+          <i class="fa-solid fa-laptop fa-2x"></i> <br> Electronics
+        </a>
+      </li>
+
+    </ul>
+   
+  </div>
+</nav>
+
+
+
+ 

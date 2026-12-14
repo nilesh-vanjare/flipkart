@@ -1,0 +1,133 @@
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark flipkart-navbar">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#">
+      Flipkart
+      <small class="text-warning">Plus ✦</small>
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+
+      <form class="d-flex search-box mx-lg-auto">
+        <input class="form-control"
+          type="search"
+          placeholder="Search for products, brands and more">
+        <button class="btn btn-light" type="button">
+          Search
+        </button>
+      </form>
+
+      <button class="btn btn-light fw-bold ms-lg-3 mt-2 mt-lg-0">
+        Login
+      </button>
+
+      <!-- <button class="btn text-white ms-lg-3">
+        🛒 Cart ({{cart.length}})
+      </button> -->
+
+    </div>
+  </div>
+</nav>
+
+<!-- Categories -->
+<div class="category-menu">
+  <div class="container d-flex justify-content-around flex-wrap">
+
+    <a href="#">Electronics</a>
+    <a href="#">TVs & Appliances</a>
+    <a href="#">Fashion</a>
+    <a href="#">Mobiles</a>
+    <a href="#">Home</a>
+    <a href="#">Beauty</a>
+
+  </div>
+</div>
+
+<!-- Banner -->
+<div class="container mt-3">
+  <div class="banner">
+    <h2>Big Shopping Days</h2>
+    <h4>Best Deals on Electronics & Fashion</h4>
+    <p>Shop Now and Save More!</p>
+    <button class="btn btn-warning fw-bold">Shop Now</button>
+  </div>
+</div>
+
+<!-- Products -->
+<div class="container mt-4">
+
+  <h3 class="mb-3">Best Deals For You</h3>
+
+  <div class="row">
+
+    @for (product of products; track product.id) {
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+
+        <div class="card product-card h-100">
+
+          <div class="discount">
+            {{product.discount}}% OFF
+          </div>
+
+          <img
+            [src]="product.image"
+            class="card-img-top product-image"
+            [alt]="product.name">
+
+          <div class="card-body">
+
+            <h5 class="card-title">
+              {{product.name}}
+            </h5>
+
+            <p class="text-muted mb-1">
+              {{product.brand}}
+            </p>
+
+            <p class="mb-2">
+              ⭐ {{product.rating}} / 5
+            </p>
+
+            <h5 class="text-success">
+              ₹{{product.finalPrice}}
+            </h5>
+
+            <del class="text-muted">
+              ₹{{product.price}}
+            </del>
+
+            <p class="text-success mt-2">
+              {{product.stock}} items available
+            </p>
+
+            <button
+              class="btn btn-primary w-100"
+              [disabled]="!product.isAvailable || product.stock === 0"
+             >
+
+              Add To Cart
+
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+
+    } @empty {
+      <div class="col-12 text-center">
+        <h5>No Products Available</h5>
+      </div>
+    }
+
+  </div>
+</div>

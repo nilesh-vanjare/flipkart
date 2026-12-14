@@ -1,0 +1,39 @@
+
+{
+    "ecomerce" : [
+        {
+        
+    "id": "1",
+    "name": "'Samsung Galaxy S24'",
+    "category": "Mobile",
+    "brand": "'Samsung'",
+    "price": "59999",
+    "discount": "10",
+    "finalPrice": "53999",
+    "rating": "4.5",
+    "stock": "20",
+    "description": "'Latest Samsung smartphone'",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-s931blgbins/gallery/in-galaxy-s25-s931-534034-sm-s931blgbins-thumb-545565869?$Q90_330_330_F_PNG$",
+    "isAvailable": "true"
+  },
+
+  {
+    "id": "2",
+    "name": "'Nike Running Shoes'",
+    "category": "Fashion",
+    "brand": "Nike",
+    "price": "4999",
+    "discount": "20",
+    "finalPrice": "3999",
+     "rating": "4.5",
+      
+    "stock": "20",
+    "description": "'Latest Samsung smartphone'",
+    "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IB1895-002_1.jpg?rnd=20200526195200&tr=w-900",
+    "isAvailable": "true"
+
+  
+  
+        }
+    ]
+}
